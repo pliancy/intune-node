@@ -45,7 +45,7 @@
     "@types/jest": "29.5.14",
     "@types/node": "22.14.0",
     "@types/qs": "6.9.18",
-    "commitizen": "4.3.1",
+    "commitizen": "6.1.1",
     "concurrently": "9.1.2",
     "cpy-cli": "5.0.0",
     "husky": "9.1.7",
