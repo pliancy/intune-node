@@ -21,7 +21,7 @@ jobs:
       # Generate a temporary app token for release and new version back
       - name: Generate scoped GitHub App token
         id: app-token
-        uses: actions/create-github-app-token@f418cff399f7aef4c2f0ad47e25ca7a6abbdd6fc # v3.4.0
+        uses: actions/create-github-app-token@acaece7d8da19e4b5d04e168913c70a76932682e # v3.5.0
         with:
           client-id: ${{ vars.RELEASE_WRITE_BACK_CLIENT_ID }}
           private-key: ${{ secrets.RELEASE_WRITE_BACK_PRIVATE_KEY }}
@@ -36,7 +36,7 @@ jobs:
       - name: Setup Node.js
         uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020 # v4
         with:
-          node-version: 26.13.1
+          node-version: 26.15.1
 
       - name: Install dependencies
         run: yarn
@@ -55,7 +55,7 @@ jobs:
 
       # Commit changes to package.json and README.md
       - name: Auto Commit
-        uses: stefanzweifel/git-auto-commit-action@d0b01107b5db882071f96de5dd4b54961ea93f4c # v7.2.1
+        uses: stefanzweifel/git-auto-commit-action@ba8f12b1ba51822476f48735ae8e6308bd9f8be6 # v7.3.1
         env:
           SKIP_COMMITIZEN: true
         with:
